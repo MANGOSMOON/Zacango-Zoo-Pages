@@ -1,0 +1,398 @@
+*{
+  font-family: "Share Tech", sans-serif;
+  text-align: center; 
+  font-size: 14px;
+  box-sizing: border-box;/*To include padding, margin and border in general*/
+}
+
+body{
+   background-color: #8c974b;
+   margin: 0 auto;
+
+}
+.titles{
+
+  font-size: 40px;
+
+}
+
+.header{
+    flex-grow: 1;
+    background-color: beige;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content:stretch;
+}
+
+.calendar{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-content:space-around;
+    justify-content:start;
+    column-gap: 22em;
+    height: auto;
+    width: auto;
+    padding: 2px;
+    z-index: +1;
+}
+
+.options{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-content:space-around;
+    align-items: center;
+    justify-content:baseline;/*Align at the beginning of the header x-axis*/
+    column-gap: 200px;
+    height: auto;
+    width: auto;
+    padding: 2px;
+    background-color: beige;
+    border-top: 1px dotted #ADAAA8;
+    position: sticky;
+    top:0; /*will go at the top after scroll*/
+    box-shadow: 3px 2px rgba(0, 0, 0, 0.297);
+
+}
+
+/*Main Menu classes*/
+.mainMenu{ 
+    display: grid;
+    grid-template-columns: auto auto auto;
+    height: auto;
+    width: auto;
+    gap:10px;
+    margin-bottom: 3em;
+    margin-left: 3em;
+    margin-right: 3em;
+
+
+}
+
+
+.mainMenu div.content{
+ display: flex;
+ align-items: center;
+ right:10px;
+ justify-content: flex-start;
+ align-content: space-around;
+ background-color:#f2c687 ;
+ column-gap: 10px;
+ border-radius: 10px;
+ padding: 1px;
+
+}
+.mainMenu div.content:hover {
+   transform: scale(1.1);/*To increase the size of the picture*/
+ transition: 0.2s;
+
+}
+.ClickMenu:hover
+{
+  background-color: #e3af6593;
+  text-decoration:underline;
+  transition: 1s;
+  border-radius: 2px;
+  color:#282827;
+}
+
+/*Alternative grid*/
+.optionalGrid{ 
+    display: grid;
+    grid-template-columns: auto auto;
+    height: auto;
+    width: auto;
+    gap:10px;
+    margin-bottom: 100px;
+    margin-left: 30px;
+    margin-right: 30px;
+
+
+}
+
+
+.optionalGrid div.content{
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ align-content:center;
+ background-color:#f2c687 ;
+ column-gap: 1em;
+ border-radius: 1em;
+ padding: 1em;
+
+}
+.optionalGrid div.content:hover {
+   transform: scale(1.1);/*To increase the size of the picture*/
+ transition: 0.2s;
+
+}
+
+/*Sections*/
+#contact_info,#vet,#snack{
+    margin-left: 10em;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-content:space-around;
+    justify-content:space-around;
+    align-items:center ;
+    height: auto;
+    width: 80%;/*Partially use the screen*/
+    padding: 2em;
+    border-radius: 30px;
+}
+
+
+.generic{
+
+  background-color:#fafbf0; 
+  border-radius: 30px;
+  padding: 9em; 
+  margin-top: 4em;
+}
+.logo
+{
+      margin-left: 70px;
+      width:100px;
+      height: auto;
+}
+
+.dropdown
+{
+  position:relative;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  align-items:baseline ;
+  background-color:beige;
+  min-width: 130px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  padding: 12px 16px;
+  border-radius: 25px; 
+}
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown:hover {
+  display: block;
+}
+
+/*Cookies and cookies buttons*/
+.cookies{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    height: auto;
+    width: auto;
+    background-color: #a39491;
+    position: fixed;
+    z-index: 30;/*Over other content*/
+    bottom:0; /*will go at the bottom */
+}
+.othercookies{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 20px;
+    justify-content:center;/*Align at the center of the x-axis*/
+    height: auto;
+    width: auto;
+}
+.justext{
+    text-align: justify;
+    font-size: 20px;
+}
+
+.ok_banner,.ok_banner:visited,.ok_banner:link
+{
+  background-color: #2CE080;
+  color: #FFF;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 2px; 
+  border: none;
+  padding: 5px;
+
+
+}
+.decline_banner,.decline_banner:visited,.decline_banner:link
+{
+  border: 2px solid #3A4649;
+  color: #2CE080;
+  padding: 5px;
+  border-radius: 2px; 
+
+
+}
+
+.ok_banner:hover
+{
+  background-color: #8de8b7;
+  text-decoration: underline;
+  transition: 1s;
+  border-radius: 2px;
+  color:#FFF;
+}
+
+.decline_banner:hover
+{
+  background-color: #897d7a;
+  text-decoration: underline;
+  transition: 1s;
+  border-radius: 2px;
+  color:#2CE080;
+}
+
+/*Class for links behaviour only for the top*/
+
+
+a:link {
+  color:#282827;
+  background-color: transparent;
+  text-decoration: none;
+}
+a:hover {
+  color:rgb(136, 13, 13);
+  background-color: rgba(210, 184, 117, 0.578);
+  text-decoration: underline;
+  transition: 1s;
+  border-radius: 10px;
+}
+a:active, a:visited{
+  color:  #282827;
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+/*Picture classes*/
+.siteMap
+{
+    width: 200px;
+    height:90px;
+    border-radius: 5%;
+}
+
+
+/*Small*/
+.imgSmall{
+  width: 30px;
+  max-height: 1%;
+
+}
+
+/*Calendar styles*/
+
+
+/*Generic pictures*/
+
+.ImgSize{
+max-width:300px;
+width:30%;
+height:30%;
+border-radius: 5%;
+box-shadow: 8px 8px 15px rgba(0, 0, 0, 0.5);
+
+}
+.FullPic{
+width:50%;
+height:60%;
+border-radius: 5%;
+box-shadow: 8px 8px 15px rgba(0, 0, 0, 0.5);
+}
+.FullPicH
+{
+  width:60%;
+  height:55%;
+  border-radius: 5%;
+  box-shadow: 8px 8px 15px rgba(0, 0, 0, 0.5);
+}
+.foot{
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    left:5px; 
+    flex-wrap: wrap;
+    height: auto;
+    width: auto;
+    row-gap: 80px;
+    background-color: #eeeda3;
+    padding: 10px;
+    margin-top: 40px;
+
+  
+  }
+
+.smallFoot{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    flex-wrap: wrap;
+    height: auto;
+    width: auto;
+
+}
+
+@media (max-width: 600px) {
+
+*{
+  font-size: 20px;
+}
+
+.mainMenu,.optionalGrid{
+grid-template-columns: auto;
+margin-bottom: 1em;
+margin-left: 1em;
+margin-right: 1em;
+
+}
+
+.calendar,.options{
+column-gap: 10px;
+
+}
+#contact_info,#vet,#snack{
+    width: 2em;/*Partially use the screen*/
+}
+.generic{
+  padding: 30px; 
+  margin-top: 15px;
+}
+.justext{
+  text-align: start;
+}
+
+
+}
+
+@media (min-width: 600px) and (max-width: 1024px) {
+
+*{
+  font-size: 18px;
+
+}
+
+.mainMenu,.optionalGrid{
+grid-template-columns: auto auto;
+}
+.calendar,.options{
+column-gap: 100px;
+}
+#contact_info,#vet,#snack{
+    width: 2em;/*Partially use the screen*/
+}
+.generic{
+  padding: 30px; 
+  margin-top: 15px;
+}
+}
