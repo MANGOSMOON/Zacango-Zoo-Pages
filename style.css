@@ -68,8 +68,6 @@ body{
     margin-bottom: 3em;
     margin-left: 3em;
     margin-right: 3em;
-
-
 }
 
 
@@ -82,8 +80,6 @@ body{
  background-color:#f2c687 ;
  column-gap: 10px;
  border-radius: 10px;
- padding: 1px;
-
 }
 .mainMenu div.content:hover {
    transform: scale(1.1);/*To increase the size of the picture*/
@@ -134,6 +130,7 @@ body{
 /*Sections*/
 #contact_info,#vet,#snack{
     margin-left: 10em;
+    margin-right: 10em;
     display: flex;
     flex-direction: column;
     flex-wrap: wrap;
@@ -141,18 +138,17 @@ body{
     justify-content:space-around;
     align-items:center ;
     height: auto;
-    width: 80%;/*Partially use the screen*/
+    width: auto;
     padding: 2em;
     border-radius: 30px;
 }
 
 
 .generic{
-
   background-color:#fafbf0; 
   border-radius: 30px;
-  padding: 9em; 
   margin-top: 4em;
+  padding:5em;
 }
 .logo
 {
@@ -192,6 +188,7 @@ body{
     width: auto;
     background-color: #a39491;
     position: fixed;
+    padding: 1em;
     z-index: 30;/*Over other content*/
     bottom:0; /*will go at the bottom */
 }
@@ -288,8 +285,13 @@ a:active, a:visited{
 }
 
 /*Calendar styles*/
-
-
+/*Frames*/
+.frames
+{
+width:50em;
+height:50em;
+border:0;
+}
 /*Generic pictures*/
 
 .ImgSize{
@@ -362,16 +364,24 @@ column-gap: 10px;
 
 }
 #contact_info,#vet,#snack{
-    width: 2em;/*Partially use the screen*/
+    margin-left: 1em;
+    margin-right: 1em;
 }
 .generic{
   padding: 30px; 
   margin-top: 15px;
 }
-.justext{
-  text-align: start;
-}
 
+
+.ImgSize{
+width:100%;
+height:100%;
+}
+.frames
+{
+width:10em;
+height:10em;
+}
 
 }
 
@@ -389,10 +399,21 @@ grid-template-columns: auto auto;
 column-gap: 100px;
 }
 #contact_info,#vet,#snack{
-    width: 2em;/*Partially use the screen*/
+    margin-left: 1em;
+    margin-right: 1em;
 }
 .generic{
   padding: 30px; 
   margin-top: 15px;
 }
+.ImgSize{
+width:100%;
+height:100%;
 }
+.frames
+{
+width:20em;
+height:20em;
+}
+}
+
